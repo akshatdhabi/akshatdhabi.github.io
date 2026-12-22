@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Songcrumb: keep the words close</title>
+<meta name="description" content="Songcrumb is a native Mac menu bar app that shows lyrics for whatever’s playing in Spotify, Apple Music or YouTube Music.">
+<meta name="theme-color" content="#ffffff">
+<meta property="og:title" content="Songcrumb: keep the words close">
+<meta property="og:description" content="Lyrics for whatever’s playing, right under your Mac’s menu bar.">
+<meta property="og:image" content="https://akshatdhabi.github.io/songcrumb/media/page-hero.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/app-icon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Nunito:wght@400;600&display=swap">
+<link rel="stylesheet" href="styles.css"></head><body>
+<header><a class="logo" href="#top"><img src="assets/app-icon.svg" alt="" width="30" height="30">songcrumb</a><nav><a href="#notes">Liner notes</a><a class="btn s" href="https://github.com/akshatdhabi/songcrumb">Download</a></nav></header>
+<main>
+<div id="top" class="song"><div class="stage">
+ <div class="cap c0" data-s="0"><h1>Keep the words close</h1><p>Songcrumb shows lyrics for whatever’s playing, right under your Mac’s menu bar.</p><div class="row"><a class="btn" href="https://github.com/akshatdhabi/songcrumb">Download from GitHub</a><button type="button" class="btn g" id="tour">Play this page, 1 min</button></div></div>
+ <div class="cap" data-s="1"><h2>It keeps time with the song</h2><p>Songcrumb finds the lyrics by itself and moves line by line as the music does. If a song only has untimed lyrics, you get the plain text.</p></div>
+ <div class="cap" data-s="2"><h2>Play it wherever you like</h2><p>Switch players and the words keep up.</p><div class="chips" id="pl" role="group" aria-label="Music player"><button type="button" aria-pressed="true">Spotify</button><button type="button" aria-pressed="false">Apple Music</button><button type="button" aria-pressed="false">YouTube Music</button></div><p class="fine" id="pl-n" aria-live="polite">Connects through the Mac app.</p></div>
+ <div class="cap" data-s="3"><h2>Your windows go under it</h2><p>The words stay on top while you work. Lock the panel and your clicks pass straight through it.</p><p class="fine">Drag the to-do list up behind the lyrics.</p></div>
+ <div class="cap" data-s="4"><h2>Set it, then forget it</h2><div class="ctl">
+  <label for="fs"><span>Size</span><output id="fs-o"></output><input id="fs" type="range" min="16" max="44" value="18"></label>
+  <label for="wd"><span>Width</span><output id="wd-o"></output><input id="wd" type="range" min="360" max="1000" step="10" value="560"></label>
+  <label for="bo"><span>Backdrop</span><output id="bo-o"></output><input id="bo" type="range" min="0" max="90" value="82"></label>
+  <div class="chips dots" id="hi" role="group" aria-label="Highlight colour"><button type="button" aria-pressed="true" style="--k:#fff">White</button><button type="button" aria-pressed="false" style="--k:#ffc29c">Peach</button><button type="button" aria-pressed="false" style="--k:#87f5c9">Mint</button><button type="button" aria-pressed="false" style="--k:#c7baff">Lavender</button></div>
+  <div class="chips" id="tf" role="group" aria-label="Typeface"><button type="button" aria-pressed="true">Mono</button><button type="button" aria-pressed="false">Rounded</button><button type="button" aria-pressed="false">System</button></div></div></div>
+
+ <div class="frame"><div class="scr">
+  <svg class="land" viewBox="0 0 1000 400" preserveAspectRatio="none" aria-hidden="true"><path id="h1" d="M0 190C160 90 300 120 460 180S780 250 1000 130V400H0Z"/><path id="h2" d="M0 280C200 190 380 300 560 270S840 180 1000 250V400H0Z"/></svg><i class="sun"></i>
+  <div class="win todo" id="todo"><div class="tb"><i></i><i></i><i></i><span>Today</span></div><ul><li>Reply to Meera</li><li>Fix the export bug</li><li>Draft the Q1 plan</li><li>Call the bank</li><li>Leave on time</li></ul></div>
+  <div class="win now" id="now"><div class="tb"><i></i><i></i><i></i><span id="now-n">Spotify</span></div><div class="nb"><svg viewBox="0 0 90 90" aria-hidden="true"><path fill="#453040" d="M0 0h90v90H0z"/><path fill="#dc7e58" d="M0 90a90 90 0 0 1 90-90v90z"/><path fill="#f6b47d" d="M30 90a60 60 0 0 1 60-60v60z"/><path fill="#ffe7bd" d="M60 90a30 30 0 0 1 30-30v30z"/></svg><div><b>Kettle in the Key of C</b><span>The Loose Biscuits</span><div class="pg"><i></i></div></div></div></div>
+  <svg class="cur" viewBox="0 0 16 22" aria-hidden="true"><path d="M1 1v17l4.4-4 3 6.6 3-1.4-2.9-6.4L14 12.600z" fill="#1d141b" stroke="#fff" stroke-width="1.4"/></svg>
+  <div class="bar" aria-hidden="true"><b>Finder</b><span>File</span><span>Edit</span><span>View</span><svg class="q" viewBox="0 0 18 18"><path d="M3 4.2v2.6M6.4 4.2v2.6M10 5.5h5.5M3 10.2h12.5M3 14h9"/></svg><span id="clk"></span></div>
+  <div class="pn" aria-hidden="true"><div class="hd"><svg class="q" viewBox="0 0 18 18"><path d="M3 4.2v2.6M6.4 4.2v2.6M10 5.5h5.5M3 10.2h12.5M3 14h9"/></svg><span></span></div><div class="vw"><div class="ls"></div></div></div>
+ </div></div>
+
+ <div class="play"><button type="button" id="pp" aria-label="Play the page"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="a" d="M8 5.200v13.600L19 12z"/><path class="b" d="M7 5h3.600v14H7zM13.400 5H17v14h-3.600z"/></svg></button><span id="t0">0:00</span><div class="trk"><div class="chs"></div><input id="scrub" type="range" min="0" max="60" step="0.05" value="0" aria-label="Scrub through the page"></div><span>1:00</span></div>
+</div></div>
+
+<section id="notes"><h2>Liner notes</h2><div class="cols">
+ <div><h3>What it needs</h3><p>macOS 14 or later on Apple Silicon. Spotify and Apple Music work through their Mac apps. YouTube Music needs a browser companion for Chrome, Edge or Brave, which is experimental.</p></div>
+ <div><h3>What it looks up</h3><p>The title, artist, album and length of the song. They go to <a href="https://lrclib.net">LRCLIB</a>, a free community lyrics database, which also sees your IP address, as any website does. Not every song is in there.</p></div>
+ <div><h3>What it leaves alone</h3><p>There’s no account, email or analytics. It doesn’t record your audio or screen, and it doesn’t save your listening history to disk.</p></div>
+ <div><h3>First launch</h3><p>This is a developer preview that Apple hasn’t notarized yet. If macOS blocks it, open System Settings, then Privacy &amp; Security, and click Open Anyway next to Songcrumb.</p></div>
+</div></section>
+<section class="end"><img src="assets/app-icon.svg" alt="Songcrumb app icon, a bitten record" width="104" height="104"><h2>Leave the music on</h2><a class="btn" href="https://github.com/akshatdhabi/songcrumb">Download from GitHub</a><p>v1.1.0, open source under the MIT licence</p></section>
+</main>
+<footer><p>Made by <a href="../">Akshat Dhabi</a></p><p>The desktop is an illustration, and its song is made up. Spotify, Apple Music and YouTube Music belong to their owners.</p></footer>
+<script src="page.js"></script></body></html>
